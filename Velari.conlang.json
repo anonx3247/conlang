@@ -1,0 +1,901 @@
+{
+  "format": "conlang-workbench",
+  "version": 2,
+  "name": "Velari copy",
+  "createdAt": "2026-11-15T01:42:06.145Z",
+  "updatedAt": "2026-11-15T01:42:06.145Z",
+  "nextId": 23,
+  "phonemes": [
+    {
+      "id": 1,
+      "symbol": "a",
+      "type": "vowel",
+      "manner": null,
+      "place": null,
+      "voicing": null,
+      "height": "open",
+      "backness": "front",
+      "rounded": false
+    },
+    {
+      "id": 2,
+      "symbol": "e",
+      "type": "vowel",
+      "manner": null,
+      "place": null,
+      "voicing": null,
+      "height": "close-mid",
+      "backness": "front",
+      "rounded": false
+    },
+    {
+      "id": 3,
+      "symbol": "i",
+      "type": "vowel",
+      "manner": null,
+      "place": null,
+      "voicing": null,
+      "height": "close",
+      "backness": "front",
+      "rounded": false
+    },
+    {
+      "id": 4,
+      "symbol": "o",
+      "type": "vowel",
+      "manner": null,
+      "place": null,
+      "voicing": null,
+      "height": "close-mid",
+      "backness": "back",
+      "rounded": true
+    },
+    {
+      "id": 5,
+      "symbol": "u",
+      "type": "vowel",
+      "manner": null,
+      "place": null,
+      "voicing": null,
+      "height": "close",
+      "backness": "back",
+      "rounded": true
+    },
+    {
+      "id": 6,
+      "symbol": "p",
+      "type": "consonant",
+      "manner": "plosive",
+      "place": "bilabial",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 7,
+      "symbol": "t",
+      "type": "consonant",
+      "manner": "plosive",
+      "place": "alveolar",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 8,
+      "symbol": "k",
+      "type": "consonant",
+      "manner": "plosive",
+      "place": "velar",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 9,
+      "symbol": "b",
+      "type": "consonant",
+      "manner": "plosive",
+      "place": "bilabial",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 10,
+      "symbol": "d",
+      "type": "consonant",
+      "manner": "plosive",
+      "place": "alveolar",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 12,
+      "symbol": "f",
+      "type": "consonant",
+      "manner": "fricative",
+      "place": "labiodental",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 13,
+      "symbol": "v",
+      "type": "consonant",
+      "manner": "fricative",
+      "place": "labiodental",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 14,
+      "symbol": "s",
+      "type": "consonant",
+      "manner": "fricative",
+      "place": "alveolar",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 15,
+      "symbol": "z",
+      "type": "consonant",
+      "manner": "fricative",
+      "place": "alveolar",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 16,
+      "symbol": "ʃ",
+      "type": "consonant",
+      "manner": "fricative",
+      "place": "postalveolar",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 17,
+      "symbol": "h",
+      "type": "consonant",
+      "manner": "fricative",
+      "place": "glottal",
+      "voicing": "voiceless",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 18,
+      "symbol": "ɾ",
+      "type": "consonant",
+      "manner": "tap/flap",
+      "place": "alveolar",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 19,
+      "symbol": "l",
+      "type": "consonant",
+      "manner": "lateral approximant",
+      "place": "alveolar",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 20,
+      "symbol": "m",
+      "type": "consonant",
+      "manner": "nasal",
+      "place": "bilabial",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 21,
+      "symbol": "n",
+      "type": "consonant",
+      "manner": "nasal",
+      "place": "alveolar",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    },
+    {
+      "id": 22,
+      "symbol": "g",
+      "type": "consonant",
+      "manner": "plosive",
+      "place": "velar",
+      "voicing": "voiced",
+      "height": null,
+      "backness": null,
+      "rounded": null
+    }
+  ],
+  "naturalClasses": [],
+  "templates": [
+    {
+      "id": 1,
+      "segments": [
+        {
+          "kind": "class",
+          "name": "C",
+          "optional": true
+        },
+        {
+          "kind": "class",
+          "name": "V"
+        },
+        {
+          "kind": "class",
+          "name": "C",
+          "optional": true
+        },
+        {
+          "kind": "class",
+          "name": "C",
+          "optional": true
+        }
+      ],
+      "description": null,
+      "active": true
+    }
+  ],
+  "constraints": [
+    {
+      "id": 1,
+      "kind": "gemination",
+      "positions": [
+        "initial",
+        "final"
+      ],
+      "description": "No geminate consonants",
+      "active": true
+    },
+    {
+      "id": 2,
+      "kind": "sequence",
+      "segments": [
+        {
+          "kind": "class",
+          "name": "V"
+        },
+        {
+          "kind": "class",
+          "name": "V"
+        }
+      ],
+      "position": "anywhere",
+      "description": "no diphthongs",
+      "active": true
+    }
+  ],
+  "rewriteRules": [],
+  "romanization": [
+    {
+      "id": 1,
+      "phoneme": "a",
+      "latin": "a"
+    },
+    {
+      "id": 2,
+      "phoneme": "e",
+      "latin": "e"
+    },
+    {
+      "id": 3,
+      "phoneme": "i",
+      "latin": "i"
+    },
+    {
+      "id": 4,
+      "phoneme": "o",
+      "latin": "o"
+    },
+    {
+      "id": 5,
+      "phoneme": "u",
+      "latin": "u"
+    },
+    {
+      "id": 6,
+      "phoneme": "p",
+      "latin": "p"
+    },
+    {
+      "id": 7,
+      "phoneme": "t",
+      "latin": "t"
+    },
+    {
+      "id": 8,
+      "phoneme": "k",
+      "latin": "k"
+    },
+    {
+      "id": 9,
+      "phoneme": "b",
+      "latin": "b"
+    },
+    {
+      "id": 10,
+      "phoneme": "d",
+      "latin": "d"
+    },
+    {
+      "id": 11,
+      "phoneme": "g",
+      "latin": "g"
+    },
+    {
+      "id": 12,
+      "phoneme": "f",
+      "latin": "f"
+    },
+    {
+      "id": 13,
+      "phoneme": "v",
+      "latin": "v"
+    },
+    {
+      "id": 14,
+      "phoneme": "s",
+      "latin": "s"
+    },
+    {
+      "id": 15,
+      "phoneme": "z",
+      "latin": "z"
+    },
+    {
+      "id": 16,
+      "phoneme": "ʃ",
+      "latin": "x"
+    },
+    {
+      "id": 17,
+      "phoneme": "h",
+      "latin": "h"
+    },
+    {
+      "id": 18,
+      "phoneme": "ɾ",
+      "latin": "r"
+    },
+    {
+      "id": 19,
+      "phoneme": "l",
+      "latin": "l"
+    },
+    {
+      "id": 20,
+      "phoneme": "m",
+      "latin": "m"
+    },
+    {
+      "id": 21,
+      "phoneme": "n",
+      "latin": "n"
+    }
+  ],
+  "partsOfSpeech": [
+    {
+      "id": 1,
+      "name": "Token",
+      "abbr": "tok"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": 1,
+      "posId": 1,
+      "name": "Number",
+      "abbr": null,
+      "order": 0,
+      "intrinsic": false,
+      "templateId": "number.sg_pl_coll",
+      "levels": [
+        {
+          "id": 1,
+          "name": "Singular",
+          "abbr": "SG",
+          "order": 0
+        },
+        {
+          "id": 2,
+          "name": "Paucal",
+          "abbr": "pc",
+          "order": 1
+        },
+        {
+          "id": 3,
+          "name": "Collective",
+          "abbr": "col",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "posId": 1,
+      "name": "Agency",
+      "abbr": null,
+      "order": 1,
+      "intrinsic": false,
+      "templateId": "gender.anim_inanim",
+      "levels": [
+        {
+          "id": 2,
+          "name": "Inert",
+          "abbr": "in",
+          "order": 1
+        },
+        {
+          "id": 3,
+          "name": "Cognizant",
+          "abbr": "cog",
+          "order": 2
+        },
+        {
+          "id": 4,
+          "name": "Rooted",
+          "abbr": "rt",
+          "order": 3
+        },
+        {
+          "id": 5,
+          "name": "Potent",
+          "abbr": "pot",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "posId": 1,
+      "name": "Aspect",
+      "abbr": null,
+      "order": 2,
+      "intrinsic": false,
+      "templateId": "aspect.prog_hab_perf",
+      "levels": [
+        {
+          "id": 1,
+          "name": "Progressive",
+          "abbr": "PROG",
+          "order": 0
+        },
+        {
+          "id": 2,
+          "name": "Habitual",
+          "abbr": "HAB",
+          "order": 1
+        },
+        {
+          "id": 3,
+          "name": "Perfect",
+          "abbr": "PRF",
+          "order": 2
+        },
+        {
+          "id": 4,
+          "name": "Inceptive",
+          "abbr": "inc",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "posId": 1,
+      "name": "Evidentiality",
+      "abbr": null,
+      "order": 3,
+      "intrinsic": false,
+      "templateId": "custom.blank",
+      "levels": [
+        {
+          "id": 0,
+          "name": "Lived",
+          "abbr": "liv",
+          "order": 0
+        },
+        {
+          "id": 1,
+          "name": "Pattern",
+          "abbr": "pat",
+          "order": 1
+        },
+        {
+          "id": 2,
+          "name": "Observation",
+          "abbr": "obs",
+          "order": 2
+        },
+        {
+          "id": 3,
+          "name": "Reported",
+          "abbr": "rep",
+          "order": 3
+        },
+        {
+          "id": 4,
+          "name": "Assumed",
+          "abbr": "asu",
+          "order": 4
+        }
+      ]
+    }
+  ],
+  "standardForms": [],
+  "rules": [
+    {
+      "id": 1,
+      "name": "Paucal",
+      "kind": "inflectional",
+      "active": true,
+      "order": 0,
+      "branches": [
+        {
+          "conditions": [
+            {
+              "position": "endsWith",
+              "segments": [
+                {
+                  "kind": "class",
+                  "name": "C"
+                }
+              ]
+            }
+          ],
+          "operations": [
+            {
+              "type": "suffix",
+              "affix": "a"
+            }
+          ]
+        },
+        {
+          "conditions": [
+            {
+              "position": "endsWith",
+              "segments": [
+                {
+                  "kind": "class",
+                  "name": "V"
+                }
+              ]
+            }
+          ],
+          "operations": [
+            {
+              "type": "replace",
+              "from": {
+                "kind": "class",
+                "name": "V"
+              },
+              "to": "a",
+              "count": 1,
+              "direction": "fromEnd"
+            }
+          ]
+        }
+      ],
+      "posIds": [
+        1
+      ],
+      "bindings": {
+        "1": 2
+      },
+      "inputPosId": null,
+      "outputPosId": null,
+      "outputIntrinsic": {},
+      "autoApply": false
+    },
+    {
+      "id": 2,
+      "name": "Collective",
+      "kind": "inflectional",
+      "active": true,
+      "order": 1,
+      "branches": [
+        {
+          "conditions": [
+            {
+              "position": "endsWith",
+              "segments": [
+                {
+                  "kind": "class",
+                  "name": "C"
+                }
+              ]
+            }
+          ],
+          "operations": [
+            {
+              "type": "suffix",
+              "affix": "i"
+            }
+          ]
+        },
+        {
+          "conditions": [
+            {
+              "position": "endsWith",
+              "segments": [
+                {
+                  "kind": "class",
+                  "name": "V"
+                }
+              ]
+            }
+          ],
+          "operations": [
+            {
+              "type": "replace",
+              "from": {
+                "kind": "class",
+                "name": "V"
+              },
+              "to": "i",
+              "count": 1,
+              "direction": "fromEnd"
+            }
+          ]
+        }
+      ],
+      "posIds": [
+        1
+      ],
+      "bindings": {
+        "1": 3
+      },
+      "inputPosId": null,
+      "outputPosId": null,
+      "outputIntrinsic": {},
+      "autoApply": false
+    }
+  ],
+  "markers": [
+    {
+      "id": 1,
+      "posId": 1,
+      "name": "Singular",
+      "bindings": {
+        "1": 1
+      }
+    }
+  ],
+  "exceptions": [],
+  "lexemes": [
+    {
+      "id": 1,
+      "form": {
+        "kind": "root",
+        "phonemic": "vel",
+        "roman": null
+      },
+      "meaning": "language, speech",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 2,
+      "form": {
+        "kind": "root",
+        "phonemic": "venu",
+        "roman": null
+      },
+      "meaning": "human",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 3,
+      "form": {
+        "kind": "root",
+        "phonemic": "kad",
+        "roman": null
+      },
+      "meaning": "color, appearance, quality",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 4,
+      "form": {
+        "kind": "root",
+        "phonemic": "ari",
+        "roman": null
+      },
+      "meaning": "pattern, structure, system",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 5,
+      "form": {
+        "kind": "root",
+        "phonemic": "velari",
+        "roman": null
+      },
+      "meaning": "language of pattern (Velari)",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 6,
+      "form": {
+        "kind": "root",
+        "phonemic": "mira",
+        "roman": null
+      },
+      "meaning": "artificial mind",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 7,
+      "form": {
+        "kind": "root",
+        "phonemic": "mirari",
+        "roman": null
+      },
+      "meaning": "neural network, transformer, LLM",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 8,
+      "form": {
+        "kind": "root",
+        "phonemic": "venari",
+        "roman": null
+      },
+      "meaning": "human nature",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    },
+    {
+      "id": 9,
+      "form": {
+        "kind": "root",
+        "phonemic": "kadari",
+        "roman": null
+      },
+      "meaning": "palette, color system",
+      "posId": 1,
+      "isException": false,
+      "rootOnly": false,
+      "glossTag": null,
+      "skippedDimensionIds": [],
+      "intrinsicLevels": {}
+    }
+  ],
+  "parents": [
+    {
+      "childId": 5,
+      "parentId": 1,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 5,
+      "parentId": 4,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 7,
+      "parentId": 6,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 7,
+      "parentId": 4,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 8,
+      "parentId": 4,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 8,
+      "parentId": 2,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 9,
+      "parentId": 3,
+      "relationship": null,
+      "notes": null
+    },
+    {
+      "childId": 9,
+      "parentId": 4,
+      "relationship": null,
+      "notes": null
+    }
+  ],
+  "overrides": [],
+  "constructions": [],
+  "phrases": [],
+  "settings": {
+    "romanizationEnabled": true,
+    "typology": {
+      "alignment": "nom_acc",
+      "wordOrder": "SOV",
+      "modality": "synthetic",
+      "headDirection": null,
+      "adposition": null,
+      "adjectivePlacement": null,
+      "genitivePlacement": null
+    },
+    "paradigmAxes": {},
+    "lastSelectedWord": {},
+    "backfillBanners": []
+  }
+}
